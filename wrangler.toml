@@ -1,0 +1,21 @@
+name = "esportbettingbot-onboarding"
+main = "src/index.js"
+compatibility_date = "2024-09-25"
+
+[vars]
+# Public vars — safe to expose to the browser
+SUPABASE_PWA_URL = "https://YOUR_PWA_PROJECT.supabase.co"
+SUPABASE_PWA_ANON_KEY = "YOUR_PWA_ANON_KEY"
+SUPABASE_HOSTED_URL = "https://YOUR_HOSTED_PROJECT.supabase.co"
+SUPABASE_HOSTED_ANON_KEY = "YOUR_HOSTED_ANON_KEY"
+RESEND_FROM_EMAIL = "onboarding@yourdomain.com"
+APP_BASE_URL = "https://onboarding.yourdomain.com"
+WIKI_URL = "https://wiki.esportbettingbot.com"
+
+# Secrets — set with: npx wrangler secret put NAME
+# SUPABASE_PWA_SERVICE_ROLE_KEY
+# SUPABASE_HOSTED_SERVICE_ROLE_KEY
+# RESEND_API_KEY
+# HMAC_SECRET
+# TWITCH_CLIENT_ID
+# TWITCH_CLIENT_SECRET
